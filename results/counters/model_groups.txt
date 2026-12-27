@@ -1,0 +1,119 @@
+test decisions: 4,393,304
+
+decisions whose item is a counter/reactive item: 12.0%
+  transformer            Recall@3: reactive items 0.5430 | build items 0.7639 | all 0.7374
+  transformer_noenemy    Recall@3: reactive items 0.5375 | build items 0.7636 | all 0.7365
+  transformer_blind      Recall@3: reactive items 0.5313 | build items 0.7636 | all 0.7358
+  transformer_threat     Recall@3: reactive items 0.5487 | build items 0.7639 | all 0.7381
+  transformer_threat_noenemy Recall@3: reactive items 0.5319 | build items 0.7636 | all 0.7359
+
+items where seeing the enemy helps most (transformer vs transformer_noenemy, Recall@3 gain):
+              item  decisions  recall3_transformer  recall3_transformer_noenemy  gain_transformer_vs_transformer_noenemy
+        Metal Skin       9356                0.144                        0.075                                    0.069
+      Dispel Magic      67225                0.607                        0.572                                    0.034
+         Knockdown      11138                0.385                        0.360                                    0.025
+         Witchmail       7559                0.521                        0.498                                    0.024
+Restorative Locket       2407                0.285                        0.263                                    0.022
+          Rebuttal       8876                0.112                        0.092                                    0.020
+  Golden Goose Egg       3224                0.304                        0.284                                    0.020
+        Suppressor      16854                0.527                        0.509                                    0.018
+       Slowing Hex      46368                0.469                        0.453                                    0.016
+    Phantom Strike      10397                0.685                        0.670                                    0.016
+    Debuff Reducer      35896                0.395                        0.380                                    0.015
+       Fury Trance       5053                0.476                        0.461                                    0.015
+
+items where seeing the enemy helps most (transformer vs transformer_blind, Recall@3 gain):
+             item  decisions  recall3_transformer  recall3_transformer_blind  gain_transformer_vs_transformer_blind
+       Metal Skin       9356                0.144                      0.014                                  0.130
+     Plated Armor      18094                0.581                      0.516                                  0.065
+Bullet Resilience      10174                0.128                      0.091                                  0.037
+      Fury Trance       5053                0.476                      0.440                                  0.037
+        Knockdown      11138                0.385                      0.351                                  0.033
+     Spellslinger       9337                0.500                      0.468                                  0.032
+     Dispel Magic      67225                0.607                      0.578                                  0.028
+   Phantom Strike      10397                0.685                      0.658                                  0.027
+         Rebuttal       8876                0.112                      0.090                                  0.022
+        Witchmail       7559                0.521                      0.500                                  0.022
+      Slowing Hex      46368                0.469                      0.449                                  0.020
+    Armor Piercer       5484                0.474                      0.456                                  0.019
+
+items where seeing the enemy helps most (transformer vs transformer_threat, Recall@3 gain):
+              item  decisions  recall3_transformer  recall3_transformer_threat  gain_transformer_vs_transformer_threat
+       Fury Trance       5053                0.476                       0.390                                   0.086
+       Veil Walker       8851                0.640                       0.591                                   0.049
+        Suppressor      16854                0.527                       0.503                                   0.025
+Restorative Locket       2407                0.285                       0.262                                   0.023
+       Point Blank      16412                0.702                       0.679                                   0.023
+      Spellslinger       9337                0.500                       0.477                                   0.023
+    Crushing Fists      11189                0.858                       0.835                                   0.023
+           Scourge       5374                0.527                       0.506                                   0.021
+          Silencer      14901                0.732                       0.712                                   0.020
+ Bullet Resilience      10174                0.128                       0.112                                   0.016
+      Shadow Weave       8342                0.656                       0.641                                   0.016
+   Slowing Bullets       8279                0.437                       0.422                                   0.015
+
+items where seeing the enemy helps most (transformer vs transformer_threat_noenemy, Recall@3 gain):
+             item  decisions  recall3_transformer  recall3_transformer_threat_noenemy  gain_transformer_vs_transformer_threat_noenemy
+       Metal Skin       9356                0.144                               0.010                                           0.134
+     Plated Armor      18094                0.581                               0.522                                           0.059
+        Witchmail       7559                0.521                               0.480                                           0.042
+      Veil Walker       8851                0.640                               0.599                                           0.041
+Bullet Resilience      10174                0.128                               0.088                                           0.040
+   Phantom Strike      10397                0.685                               0.649                                           0.036
+        Knockdown      11138                0.385                               0.350                                           0.035
+     Dispel Magic      67225                0.607                               0.573                                           0.034
+   Ethereal Shift       8286                0.486                               0.453                                           0.034
+      Cheat Death       8390                0.554                               0.527                                           0.027
+     Spellslinger       9337                0.500                               0.474                                           0.026
+       Suppressor      16854                0.527                               0.504                                           0.024
+
+share of decisions buying each group, actual vs predicted, by enemy team build (same mix of game phases in every row):
+         group       enemy_build  actual_rate  predicted_transformer  predicted_transformer_noenemy  predicted_transformer_blind  predicted_transformer_threat  predicted_transformer_threat_noenemy
+spirit defence    most gun-heavy       0.0262                 0.0245                         0.0270                       0.0319                        0.0247                                0.0313
+spirit defence               gun       0.0324                 0.0282                         0.0297                       0.0328                        0.0289                                0.0323
+spirit defence             mixed       0.0362                 0.0305                         0.0312                       0.0328                        0.0315                                0.0323
+spirit defence            spirit       0.0403                 0.0331                         0.0326                       0.0329                        0.0343                                0.0324
+spirit defence most spirit-heavy       0.0450                 0.0360                         0.0337                       0.0318                        0.0375                                0.0315
+bullet defence    most gun-heavy       0.0101                 0.0099                         0.0085                       0.0056                        0.0097                                0.0056
+bullet defence               gun       0.0075                 0.0079                         0.0074                       0.0058                        0.0078                                0.0058
+bullet defence             mixed       0.0061                 0.0066                         0.0066                       0.0059                        0.0064                                0.0058
+bullet defence            spirit       0.0049                 0.0055                         0.0059                       0.0059                        0.0053                                0.0059
+bullet defence most spirit-heavy       0.0033                 0.0040                         0.0049                       0.0058                        0.0038                                0.0058
+debuff removal    most gun-heavy       0.0293                 0.0276                         0.0270                       0.0278                        0.0279                                0.0280
+debuff removal               gun       0.0320                 0.0297                         0.0285                       0.0290                        0.0299                                0.0292
+debuff removal             mixed       0.0328                 0.0306                         0.0291                       0.0294                        0.0307                                0.0296
+debuff removal            spirit       0.0333                 0.0310                         0.0295                       0.0296                        0.0311                                0.0299
+debuff removal most spirit-heavy       0.0317                 0.0302                         0.0288                       0.0288                        0.0301                                0.0291
+
+chance that a decision buys the counter, actual vs predicted, by how fed that enemy hero is right now (souls vs lobby average; same mix of game phases):
+          item enemy_hero enemy_souls_vs_lobby  decisions  actual_rate  predicted_transformer  predicted_transformer_noenemy  predicted_transformer_blind  predicted_transformer_threat  predicted_transformer_threat_noenemy
+    Metal Skin       Haze  >3k below lobby avg      31007       0.0026                 0.0037                         0.0031                       0.0026                        0.0032                                0.0030
+    Metal Skin       Haze           1-3k below     123710       0.0031                 0.0035                         0.0028                       0.0023                        0.0032                                0.0024
+    Metal Skin       Haze      about avg (±1k)     685132       0.0031                 0.0037                         0.0028                       0.0022                        0.0035                                0.0023
+    Metal Skin       Haze           1-3k above     216878       0.0040                 0.0043                         0.0031                       0.0024                        0.0043                                0.0024
+    Metal Skin       Haze  >3k above lobby avg     216056       0.0087                 0.0070                         0.0044                       0.0032                        0.0076                                0.0031
+Phantom Strike   Vindicta  >3k below lobby avg      95112       0.0059                 0.0048                         0.0032                       0.0031                        0.0044                                0.0030
+Phantom Strike   Vindicta           1-3k below     203468       0.0046                 0.0035                         0.0023                       0.0022                        0.0033                                0.0021
+Phantom Strike   Vindicta      about avg (±1k)     447653       0.0041                 0.0030                         0.0019                       0.0019                        0.0030                                0.0017
+Phantom Strike   Vindicta           1-3k above      53143       0.0047                 0.0031                         0.0020                       0.0019                        0.0032                                0.0017
+Phantom Strike   Vindicta  >3k above lobby avg      16381       0.0061                 0.0041                         0.0025                       0.0024                        0.0042                                0.0021
+     Knockdown   Vindicta  >3k below lobby avg      95112       0.0040                 0.0039                         0.0027                       0.0026                        0.0041                                0.0027
+     Knockdown   Vindicta           1-3k below     203468       0.0055                 0.0046                         0.0031                       0.0030                        0.0048                                0.0031
+     Knockdown   Vindicta      about avg (±1k)     447653       0.0051                 0.0040                         0.0026                       0.0026                        0.0045                                0.0026
+     Knockdown   Vindicta           1-3k above      53143       0.0058                 0.0044                         0.0028                       0.0027                        0.0053                                0.0027
+     Knockdown   Vindicta  >3k above lobby avg      16381       0.0082                 0.0049                         0.0030                       0.0030                        0.0064                                0.0030
+  Dispel Magic       Shiv  >3k below lobby avg     117166       0.0181                 0.0158                         0.0128                       0.0133                        0.0159                                0.0133
+  Dispel Magic       Shiv           1-3k below     264225       0.0179                 0.0157                         0.0130                       0.0133                        0.0158                                0.0133
+  Dispel Magic       Shiv      about avg (±1k)     690127       0.0168                 0.0145                         0.0118                       0.0121                        0.0148                                0.0121
+  Dispel Magic       Shiv           1-3k above     114763       0.0192                 0.0152                         0.0123                       0.0125                        0.0160                                0.0125
+  Dispel Magic       Shiv  >3k above lobby avg      43166       0.0237                 0.0177                         0.0143                       0.0144                        0.0194                                0.0144
+  Counterspell       Lash  >3k below lobby avg     112139       0.0150                 0.0099                         0.0079                       0.0080                        0.0100                                0.0082
+  Counterspell       Lash           1-3k below     286406       0.0131                 0.0084                         0.0067                       0.0068                        0.0087                                0.0069
+  Counterspell       Lash      about avg (±1k)     702895       0.0110                 0.0067                         0.0054                       0.0054                        0.0074                                0.0055
+  Counterspell       Lash           1-3k above     105940       0.0119                 0.0071                         0.0056                       0.0057                        0.0082                                0.0058
+  Counterspell       Lash  >3k above lobby avg      46142       0.0152                 0.0089                         0.0069                       0.0071                        0.0109                                0.0072
+  Spellbreaker    Paradox  >3k below lobby avg      81376       0.0103                 0.0065                         0.0051                       0.0055                        0.0067                                0.0056
+  Spellbreaker    Paradox           1-3k below     188285       0.0061                 0.0039                         0.0030                       0.0033                        0.0041                                0.0032
+  Spellbreaker    Paradox      about avg (±1k)     494992       0.0054                 0.0036                         0.0027                       0.0029                        0.0038                                0.0029
+  Spellbreaker    Paradox           1-3k above      81815       0.0056                 0.0033                         0.0026                       0.0028                        0.0037                                0.0028
+  Spellbreaker    Paradox  >3k above lobby avg      33095       0.0075                 0.0044                         0.0033                       0.0036                        0.0049                                0.0035

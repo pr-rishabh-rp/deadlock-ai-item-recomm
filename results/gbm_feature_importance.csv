@@ -1,0 +1,783 @@
+feature,total_gain
+unspent_souls,6632400.0
+souls,3150557.5
+inventory_value,2818933.25
+level,2693607.5
+time_s,887570.1875
+team_souls,784001.75
+own:Mystic Burst,774367.1875
+own:Extra Spirit,706014.75
+team_level,694702.6875
+own:Mystic Expansion,587864.5
+own:Sprint Boots,584847.5
+own:Improved Spirit,544713.25
+own:Extra Charge,511316.625
+own:Swift Striker,494889.9375
+own:Rapid Rounds,476154.96875
+own:Spirit Strike,473973.34375
+own:Stalker,468927.46875
+hero:hero13,452138.40625
+own:Compress Cooldown,448881.0
+own:Extra Health,443792.46875
+own:Grit,440474.53125
+own:Close Quarters,416952.65625
+own:Extra Stamina,402723.8125
+own:Melee Lifesteal,394754.4375
+hero:hero65,388774.1875
+hero:hero7,388151.65625
+hero:hero84,387254.0625
+own:Extended Magazine,381580.15625
+own:Duration Extender,375581.53125
+own:Mystic Vulnerability,354641.59375
+own:High-Velocity Rounds,350471.5625
+hero:hero64,332234.75
+own:Monster Rounds,328731.1875
+own:Tankbuster,327283.09375
+hero:hero31,323338.21875
+hero:hero19,322317.90625
+hero:hero15,317883.125
+damage_dealt,315177.96875
+hero:hero87,309697.40625
+hero:hero10,301172.90625
+own:Quicksilver Reload,293893.21875
+own:Tesla Bullets,287468.375
+hero:hero63,284848.78125
+own:Superior Cooldown,281078.1875
+last_bought:Debuff Reducer,278873.03125
+hero:hero16,271811.46875
+bullet_damage_taken,263714.28125
+last_bought:Slowing Bullets,260775.0625
+own:Restorative Shot,259086.046875
+own:Titanic Magazine,254806.8125
+own:Opening Rounds,250593.40625
+hero:hero3,247278.4375
+own:Enduring Speed,246080.859375
+hero:hero50,246044.84375
+hero:hero27,244479.1875
+hero:hero67,244305.4375
+enemy_souls,243241.828125
+own:Mystic Regeneration,241860.625
+hero:hero6,239896.734375
+hero:hero1,239857.6875
+own:Extra Regen,236869.84375
+own:Torment Pulse,234072.171875
+hero:hero81,233180.59375
+enemy_level,229905.78125
+damage_taken,225354.65625
+buildings_taken,223497.09375
+ability_damage_taken,219138.96875
+own:Radiant Regeneration,218533.40625
+hero:hero72,217925.390625
+own:Bullet Resist Shredder,217258.515625
+hero:hero14,214094.078125
+own:Burst Fire,213346.5625
+hero:hero17,211808.015625
+hero:hero76,209782.390625
+own:Battle Vest,209764.890625
+level_diff,208376.71875
+last_bought:Extra Stamina,206496.15625
+hero:hero80,204974.953125
+own:Long Range,201540.078125
+hero:hero18,199673.390625
+hero:hero78,198266.25
+hero:hero4,196077.328125
+hero:hero88,195794.828125
+own:Headshot Booster,194797.828125
+own:Spirit Lifesteal,194793.34375
+hero:hero20,186802.5625
+hero:hero2,186027.578125
+hero:hero11,184013.046875
+last_bought:Sprint Boots,176328.09375
+own:Sharpshooter,173994.171875
+hero:hero86,172407.671875
+own:Cold Front,169666.296875
+own:Active Reload,167434.890625
+hero:hero66,167403.34375
+own:Hunter's Aura,166659.59375
+own:Healbane,165491.90625
+own:Arcane Surge,165206.109375
+own:Dispel Magic,164505.40625
+own:Healing Booster,164050.953125
+own:Trophy Collector,162176.671875
+own:Spirit Snatch,162057.21875
+last_bought:Extra Spirit,161393.234375
+average_badge,159814.9375
+souls_diff,157848.828125
+own:Melee Charge,152567.84375
+hero:hero77,149798.8125
+hero:hero58,147859.015625
+own:Rapid Recharge,145926.21875
+team_kills,144788.9375
+last_bought:High-Velocity Rounds,143092.953125
+own:Fleetfoot,141170.65625
+own:Guardian Ward,141147.109375
+kills,138703.40625
+hero:hero85,136414.90625
+own:Cultist Sacrifice,135407.09375
+hero:hero79,134866.4375
+own:Fortitude,133237.34375
+enemy_kills,131041.3671875
+last_bought:Mystic Burst,127737.3359375
+hero:hero69,122323.6875
+own:Mystic Shot,118140.3671875
+hero:hero52,116874.390625
+assists,115246.4140625
+own:Surge of Power,115033.234375
+hero:hero12,112265.65625
+buildings_lost,111883.6484375
+deaths,111803.4375
+own:Enchanter's Emblem,111456.3828125
+own:Lifestrike,111173.7578125
+own:Greater Expansion,105115.2578125
+own:Headhunter,101145.5546875
+own:Toxic Bullets,100962.890625
+last_bought:Spirit Lifesteal,97188.1171875
+last_bought:Grit,96879.765625
+last_bought:Monster Rounds,96282.3125
+hero:hero25,95769.09375
+own:Kinetic Dash,95330.8515625
+last_bought:Extra Charge,91128.390625
+last_bought:Rapid Rounds,90965.453125
+last_bought:Compress Cooldown,90872.4765625
+own:Express Shot,90584.2578125
+own:Slowing Hex,90432.6796875
+hero:hero35,88751.59375
+last_bought:Bullet Lifesteal,87426.109375
+own:Stamina Mastery,87312.9765625
+own:Ricochet,82759.5859375
+own:Recharging Rush,81675.1015625
+own:Spirit Resilience,81474.6484375
+own:Superior Duration,80871.765625
+last_bought:Extra Regen,78756.21875
+own:Escalating Exposure,78088.6953125
+last_bought:Spirit Shredder,77308.34375
+hero:hero8,75047.5859375
+own:Boundless Spirit,74701.4296875
+own:Bullet Lifesteal,73821.140625
+own:Spirit Shielding,70263.890625
+last_bought:Weakening Headshot,70220.796875
+own:Reactive Barrier,69699.0078125
+own:Mercurial Magnum,68668.921875
+enemy_items:Battle Vest,68118.578125
+own:Capacitor,67542.2734375
+own:Berserker,67463.734375
+last_bought:Improved Spirit,66354.0859375
+last_bought:Extended Magazine,66062.578125
+last_bought:Swift Striker,65323.53125
+own:Spirit Burn,64787.52734375
+last_bought:Mystic Expansion,64042.1484375
+own:Warp Stone,63867.484375
+last_bought:Restorative Shot,63609.89453125
+hero:hero60,62272.05078125
+last_bought:pad,62098.6953125
+own:Suppressor,61827.73828125
+last_bought:Mystic Regeneration,60517.05859375
+enemy_items:Improved Spirit,58972.5
+enemy_items:Healbane,58755.64453125
+last_bought:Reactive Barrier,58280.59765625
+ally_items:Battle Vest,55202.8515625
+enemy_items:Opening Rounds,54837.58984375
+enemy_items:Extra Regen,54791.95703125
+own:Debuff Reducer,54713.203125
+last_bought:Rusted Barrel,54685.41796875
+enemy_items:Radiant Regeneration,54017.44140625
+ally_items:Improved Spirit,53898.93359375
+enemy_items:Restorative Shot,53619.03515625
+enemy_items:Swift Striker,53288.24609375
+enemy_items:Mystic Burst,52320.66015625
+ally_items:Healbane,52205.35546875
+last_bought:Enduring Speed,51796.62109375
+enemy_items:Healing Booster,51703.19140625
+enemy_items:Mystic Expansion,51603.49609375
+enemy_items:Trophy Collector,50832.71484375
+ally_items:Opening Rounds,50746.390625
+enemy_items:Extra Charge,49984.86328125
+own:Weakening Headshot,49429.08984375
+ally_items:Extra Regen,49018.5
+enemy_items:Quicksilver Reload,48906.3046875
+ally_items:Restorative Shot,47763.85546875
+enemy_items:Enchanter's Emblem,47634.3984375
+own:Split Shot,47629.703125
+ally_items:Swift Striker,47486.58203125
+last_bought:Spirit Strike,47379.69140625
+ally_items:Trophy Collector,46255.37109375
+enemy_items:Stalker,45890.9765625
+enemy_items:Enduring Speed,45818.5859375
+own:Spirit Sap,45705.45703125
+last_bought:Healing Rite,45677.05078125
+enemy_items:Close Quarters,45426.15234375
+ally_items:Mystic Expansion,45130.671875
+ally_items:Mystic Burst,44724.140625
+enemy_items:Monster Rounds,44464.09375
+ally_items:Extra Charge,44385.80859375
+ally_items:Radiant Regeneration,44011.94921875
+ally_items:Healing Booster,43815.64453125
+enemy_items:Titanic Magazine,42521.5234375
+ally_items:Enchanter's Emblem,42253.25
+ally_items:Quicksilver Reload,42203.5078125
+enemy_items:Tankbuster,41852.55078125
+enemy_items:Rapid Recharge,41835.171875
+own:Mystic Slow,41644.7578125
+enemy_items:Dispel Magic,41268.75
+ally_items:Enduring Speed,41035.53515625
+last_bought:Healing Booster,40984.765625
+enemy_items:Bullet Resist Shredder,40935.9296875
+last_bought:Opening Rounds,40813.125
+own:Rusted Barrel,40804.62109375
+own:Ballistic Enchantment,40706.765625
+last_bought:Active Reload,40522.01171875
+ally_items:Stalker,40497.1015625
+own:Crushing Fists,40190.58984375
+enemy_items:Fortitude,40147.5234375
+own:Spirit Shredder,39325.8515625
+ally_items:Close Quarters,39313.65625
+last_bought:Extra Health,39179.64453125
+enemy_items:Extra Spirit,39150.7734375
+enemy_items:Slowing Hex,39033.65625
+enemy:hero84,38713.76171875
+enemy_items:Cultist Sacrifice,38318.07421875
+ally_items:Monster Rounds,37911.25390625
+last_bought:Duration Extender,37630.30859375
+own:Silencer,37430.4609375
+ally_items:Rapid Recharge,37327.71875
+own:Counterspell,37227.06640625
+own:Weapon Shielding,37065.75390625
+ally_items:Titanic Magazine,37051.4296875
+ally_items:Dispel Magic,36981.69921875
+enemy_items:Spirit Snatch,36081.19140625
+ally_items:Bullet Resist Shredder,36001.65625
+enemy_items:Spirit Shielding,35755.515625
+ally_items:Fortitude,35414.4296875
+last_bought:Mystic Vulnerability,35411.5625
+last_bought:Quicksilver Reload,35142.39453125
+ally_items:Extra Spirit,35099.515625
+enemy_items:Melee Lifesteal,34861.01171875
+ally_items:Tankbuster,34850.3046875
+last_bought:Radiant Regeneration,34546.7890625
+own:Healing Rite,34481.640625
+own:Siphon Bullets,34156.83984375
+enemy_items:Superior Cooldown,33627.04296875
+last_bought:Titanic Magazine,32840.109375
+enemy_items:Stamina Mastery,32458.2265625
+enemy_items:Spirit Resilience,32430.59765625
+own:Hollow Point,32234.43359375
+last_bought:Stalker,32107.40625
+ally_items:Cultist Sacrifice,32035.107421875
+last_bought:Cultist Sacrifice,31975.146484375
+enemy_items:Extra Health,31808.859375
+enemy_items:Torment Pulse,31764.24609375
+own:Point Blank,31735.06640625
+own:Refresher,31679.337890625
+ally_items:Spirit Snatch,31603.765625
+enemy_items:Mystic Shot,31059.52734375
+ally_items:Slowing Hex,31053.14453125
+enemy_items:Fleetfoot,30931.326171875
+ally_items:Spirit Shielding,30661.208984375
+own:Majestic Leap,30528.689453125
+own:Mystic Reverb,30169.791015625
+enemy_items:Arcane Surge,29828.21875
+last_bought:Spirit Snatch,29681.740234375
+ally_items:Melee Lifesteal,29271.849609375
+enemy_items:Burst Fire,29155.013671875
+own:Unstoppable,29123.359375
+own:Intensifying Magazine,29117.875
+own:Infuser,29114.384765625
+ally_items:Spirit Resilience,28974.6796875
+ally_items:Superior Cooldown,28686.826171875
+enemy_items:Reactive Barrier,28125.298828125
+ally_items:Stamina Mastery,28102.130859375
+enemy_items:Superior Duration,28071.939453125
+enemy_items:Greater Expansion,27999.904296875
+enemy_items:Compress Cooldown,27910.240234375
+ally:hero84,27327.1640625
+enemy_items:Boundless Spirit,26953.30078125
+own:Weighted Shots,26437.615234375
+ally_items:Extra Health,26210.712890625
+last_bought:Healbane,25767.50390625
+enemy_items:Mystic Vulnerability,25726.79296875
+ally_items:Torment Pulse,25561.86328125
+ally_items:Mystic Shot,25441.03515625
+enemy_items:Hunter's Aura,25395.7265625
+enemy_items:Warp Stone,25302.044921875
+ally_items:Fleetfoot,25258.662109375
+ally_items:Greater Expansion,24642.95703125
+enemy_items:Recharging Rush,24533.919921875
+enemy_items:Surge of Power,24492.7734375
+last_bought:Stamina Mastery,24373.955078125
+last_bought:Enchanter's Emblem,24287.783203125
+enemy_items:Cold Front,24195.17578125
+enemy_items:Spirit Lifesteal,24082.58203125
+last_bought:Slowing Hex,24024.74609375
+ally_items:Arcane Surge,23995.83203125
+enemy:hero13,23961.478515625
+last_bought:Melee Charge,23803.529296875
+ally_items:Superior Duration,23743.734375
+last_bought:Battle Vest,23373.271484375
+own:Spiritual Overflow,23198.173828125
+own:Phantom Strike,23198.08984375
+own:Veil Walker,23108.0390625
+ally_items:Compress Cooldown,23094.541015625
+enemy_items:Toxic Bullets,22907.169921875
+own:Transcendent Cooldown,22758.833984375
+last_bought:Long Range,22695.599609375
+last_bought:Bullet Resist Shredder,22599.60546875
+last_bought:Headshot Booster,22548.865234375
+ally_items:Boundless Spirit,22523.556640625
+enemy:hero31,22262.517578125
+enemy_items:Spirit Burn,22223.44921875
+enemy_items:Sharpshooter,22209.859375
+ally_items:Reactive Barrier,22181.353515625
+last_bought:Close Quarters,21920.2578125
+enemy_items:Plated Armor,21789.41796875
+enemy_items:Spirit Strike,21769.62890625
+own:Heroic Aura,21613.796875
+enemy_items:Headhunter,21499.41796875
+enemy_items:Melee Charge,21495.337890625
+last_bought:Express Shot,21456.81640625
+last_bought:Mystic Shot,21391.232421875
+ally_items:Warp Stone,20833.388671875
+ally_items:Mystic Vulnerability,20630.013671875
+ally_items:Hunter's Aura,20623.970703125
+own:Witchmail,20607.970703125
+enemy_items:Lifestrike,20573.66796875
+ally_items:Recharging Rush,20252.900390625
+last_bought:Rapid Recharge,20133.482421875
+enemy_items:Escalating Exposure,20104.9140625
+last_bought:Melee Lifesteal,20102.978515625
+enemy_items:Counterspell,19905.314453125
+ally_items:Cold Front,19801.896484375
+enemy_items:High-Velocity Rounds,19771.259765625
+ally_items:Surge of Power,19769.61328125
+ally_items:Spirit Lifesteal,19282.470703125
+enemy:hero7,19129.458984375
+own:Restorative Locket,19104.1015625
+ally_items:Toxic Bullets,18989.958984375
+last_bought:Fortitude,18661.390625
+enemy_items:Extra Stamina,18490.125
+midboss_taken,18421.38671875
+enemy_items:Active Reload,18388.1875
+enemy:hero3,18385.88671875
+last_bought:Sharpshooter,18344.232421875
+own:Arctic Blast,17851.564453125
+last_bought:Spirit Shielding,17707.49609375
+last_bought:Superior Cooldown,17692.8125
+ally_items:Headhunter,17596.73828125
+last_bought:Warp Stone,17557.056640625
+ally_items:Spirit Strike,17421.142578125
+enemy_items:Tesla Bullets,17334.41796875
+enemy_items:Suppressor,17161.3984375
+last_bought:Tesla Bullets,17110.779296875
+midboss_lost,16955.125
+last_bought:Capacitor,16877.62109375
+ally_items:Sharpshooter,16862.53515625
+last_bought:Surge of Power,16848.90234375
+enemy_items:Express Shot,16811.55078125
+enemy_items:Ricochet,16643.19140625
+enemy_items:Headshot Booster,16640.36328125
+ally_items:High-Velocity Rounds,16621.001953125
+last_bought:Arcane Surge,16533.8125
+own:Lucky Shot,16501.9921875
+ally_items:Lifestrike,16451.05078125
+enemy_items:Kinetic Dash,16447.3828125
+ally_items:Counterspell,16332.3271484375
+ally_items:Melee Charge,16202.828125
+enemy:hero1,16072.791015625
+enemy_items:Mystic Reverb,15960.0927734375
+ally_items:Escalating Exposure,15935.1630859375
+ally_items:Extra Stamina,15620.4716796875
+enemy_items:Capacitor,15563.0869140625
+own:Golden Goose Egg,15480.484375
+ally_items:Burst Fire,15434.9091796875
+own:Divine Barrier,15255.4169921875
+enemy_items:Grit,15130.27734375
+enemy_items:Berserker,15076.431640625
+ally_items:Spirit Burn,15015.2861328125
+enemy_items:Rebuttal,14792.4794921875
+last_bought:Tankbuster,14675.3056640625
+enemy:hero10,14671.72265625
+last_bought:Lifestrike,14602.6318359375
+last_bought:Trophy Collector,14428.4873046875
+ally_items:Headshot Booster,14230.380859375
+enemy:hero15,14103.2021484375
+last_bought:Dispel Magic,14098.9013671875
+ally:hero7,14085.5703125
+ally_items:Suppressor,14085.490234375
+last_bought:Headhunter,14034.2841796875
+own:Slowing Bullets,14000.5703125
+own:Decay,13901.0322265625
+ally_items:Express Shot,13779.078125
+last_bought:Recharging Rush,13772.6845703125
+last_bought:Greater Expansion,13769.3955078125
+last_bought:Torment Pulse,13756.779296875
+last_bought:Spirit Resilience,13680.58984375
+enemy:hero4,13500.8759765625
+enemy_items:Duration Extender,13388.830078125
+own:Knockdown,13386.982421875
+enemy:hero63,13220.2255859375
+last_bought:Hunter's Aura,13119.396484375
+enemy:hero19,13078.029296875
+ally_items:Tesla Bullets,13014.46484375
+enemy_items:Mystic Regeneration,13005.3134765625
+ally_items:Active Reload,12862.0712890625
+ally_items:Ricochet,12826.044921875
+enemy:hero87,12822.7978515625
+ally_items:Kinetic Dash,12765.201171875
+own:Rebuttal,12732.3447265625
+ally:hero31,12709.6923828125
+own:Vortex Web,12706.9189453125
+ally_items:Grit,12616.6611328125
+enemy:hero65,12612.208984375
+own:Alchemical Fire,12590.0185546875
+enemy_items:Rapid Rounds,12441.7421875
+enemy:hero64,12339.5908203125
+ally_items:Rebuttal,12233.8154296875
+enemy:hero78,12223.712890625
+enemy_items:Unstoppable,12124.9853515625
+ally_items:Berserker,11970.4423828125
+last_bought:Fleetfoot,11866.048828125
+ally_items:Capacitor,11770.1455078125
+enemy_items:Guardian Ward,11754.0712890625
+own:Vampiric Burst,11530.6181640625
+enemy:hero50,11514.09765625
+ally_items:Duration Extender,11461.791015625
+ally:hero13,11421.2255859375
+enemy_items:Bullet Lifesteal,11406.072265625
+enemy:hero6,11397.154296875
+enemy_items:Extended Magazine,11354.3310546875
+own:Plated Armor,11164.3623046875
+ally_items:Mystic Regeneration,11140.990234375
+own:Healing Nova,11054.98828125
+enemy_items:Point Blank,10932.3056640625
+enemy_items:Mercurial Magnum,10865.451171875
+own:Cursed Relic,10762.6015625
+enemy_items:Weapon Shielding,10758.1533203125
+ally_items:Unstoppable,10749.0771484375
+enemy_items:Sprint Boots,10700.744140625
+enemy:hero88,10564.392578125
+enemy_items:Knockdown,10545.4755859375
+enemy:hero72,10352.0048828125
+own:Shadow Weave,10283.853515625
+enemy_items:Weakening Headshot,10216.2861328125
+ally:hero4,10210.6259765625
+enemy:hero27,10202.2685546875
+last_bought:Cold Front,10135.0361328125
+ally:hero64,10126.9443359375
+enemy:hero86,10124.1259765625
+ally:hero15,10037.40234375
+ally_items:Rapid Rounds,9900.23046875
+own:Spellslinger,9850.2421875
+enemy_items:Veil Walker,9840.26171875
+last_bought:Kinetic Dash,9773.7412109375
+ally_items:Guardian Ward,9771.8076171875
+ally_items:Bullet Lifesteal,9729.001953125
+enemy:hero2,9656.607421875
+ally_items:Extended Magazine,9555.728515625
+enemy_items:Debuff Reducer,9537.4248046875
+enemy:hero11,9506.4365234375
+enemy:hero17,9496.115234375
+ally_items:Metal Skin,9462.5625
+enemy_items:Transcendent Cooldown,9418.1279296875
+enemy:hero18,9417.4501953125
+last_bought:Mercurial Magnum,9384.89453125
+enemy:hero20,9376.9599609375
+ally_items:Weapon Shielding,9324.5986328125
+enemy_items:Weighted Shots,9227.0341796875
+enemy:hero14,9132.3583984375
+ally_items:Point Blank,9124.1865234375
+last_bought:Superior Duration,9069.259765625
+enemy_items:Restorative Locket,9036.7705078125
+enemy:hero12,8998.2138671875
+ally_items:Sprint Boots,8988.1884765625
+ally:hero65,8934.6533203125
+enemy_items:Siphon Bullets,8931.3115234375
+ally:hero78,8918.142578125
+enemy:hero66,8914.541015625
+enemy_items:Spiritual Overflow,8782.986328125
+ally:hero19,8782.005859375
+enemy:hero67,8682.9716796875
+own:Rescue Beam,8642.0693359375
+ally_items:Spellbreaker,8621.5302734375
+ally:hero10,8613.25
+enemy:hero77,8558.5869140625
+ally:hero86,8539.220703125
+ally_items:Weakening Headshot,8518.390625
+ally_items:Plated Armor,8491.8955078125
+last_bought:Boundless Spirit,8487.658203125
+ally_items:Mystic Reverb,8438.51171875
+enemy_items:Intensifying Magazine,8420.7822265625
+ally:hero63,8362.615234375
+enemy:hero58,8311.064453125
+ally:hero87,8255.244140625
+ally:hero20,8245.19140625
+ally_items:Transcendent Cooldown,8204.9267578125
+last_bought:Guardian Ward,8180.6748046875
+enemy_items:Spirit Shredder,8158.94970703125
+own:Fury Trance,8157.62841796875
+last_bought:Burst Fire,8111.88232421875
+enemy:hero16,7977.4296875
+enemy_items:Hollow Point,7962.9072265625
+enemy_items:Heroic Aura,7915.81201171875
+enemy_items:Metal Skin,7900.43994140625
+ally_items:Knockdown,7898.78125
+ally:hero3,7884.21923828125
+ally_items:Veil Walker,7883.0400390625
+ally:hero27,7807.05810546875
+ally:hero6,7800.28759765625
+ally:hero1,7757.775390625
+ally_items:Debuff Reducer,7737.2802734375
+ally:hero67,7713.65576171875
+own:Glass Cannon,7660.51513671875
+ally_items:Mercurial Magnum,7635.40771484375
+enemy_items:Silencer,7623.75439453125
+last_bought:Ballistic Enchantment,7606.2353515625
+enemy_items:Healing Rite,7577.04150390625
+ally_items:Restorative Locket,7555.13671875
+ally_items:Siphon Bullets,7475.560546875
+own:Escalating Resilience,7440.02490234375
+enemy:hero80,7430.81298828125
+enemy:hero81,7407.43896484375
+ally_items:Weighted Shots,7371.724609375
+enemy_items:Cursed Relic,7341.93310546875
+ally_items:Intensifying Magazine,7336.498046875
+ally_items:Heroic Aura,7290.787109375
+enemy_items:Rusted Barrel,7254.623046875
+enemy:hero85,7241.52099609375
+enemy:hero76,7222.7998046875
+own:Leech,7214.63916015625
+enemy_items:Indomitable,7165.82421875
+last_bought:Suppressor,7132.57568359375
+ally_items:Spirit Shredder,7124.005859375
+enemy_items:Split Shot,7099.861328125
+ally:hero14,7026.2109375
+ally_items:Spiritual Overflow,7015.5390625
+ally:hero17,6996.6376953125
+ally:hero18,6991.95751953125
+own:Juggernaut,6980.7587890625
+ally:hero88,6873.9228515625
+ally:hero12,6786.39404296875
+enemy_items:Majestic Leap,6758.88720703125
+ally:hero72,6723.78515625
+enemy_items:Ballistic Enchantment,6714.17822265625
+enemy:hero79,6705.63134765625
+ally_items:Hollow Point,6679.68603515625
+own:Echo Shard,6647.33935546875
+ally_items:Silencer,6564.75634765625
+enemy_items:Decay,6533.8603515625
+ally:hero76,6485.0966796875
+enemy:hero25,6482.50390625
+ally_items:Indomitable,6481.17822265625
+enemy_items:Long Range,6466.751953125
+enemy_items:Arctic Blast,6446.8916015625
+ally:hero11,6401.55712890625
+ally:hero16,6361.77783203125
+own:Spellbreaker,6333.39111328125
+last_bought:Toxic Bullets,6309.5029296875
+ally:hero85,6305.00390625
+ally:hero2,6296.09912109375
+enemy_items:Shadow Weave,6283.07666015625
+ally:hero50,6255.4580078125
+last_bought:Ricochet,6244.78759765625
+ally:hero77,6219.482421875
+ally_items:Ballistic Enchantment,6181.57177734375
+own:Healing Tempo,6103.38671875
+enemy_items:Spellbreaker,5991.712890625
+ally_items:Healing Rite,5990.51806640625
+ally:hero81,5971.62353515625
+enemy_items:Lucky Shot,5947.302734375
+enemy_items:Refresher,5946.19921875
+ally:hero66,5936.1953125
+ally_items:Rusted Barrel,5889.24951171875
+enemy_items:Divine Barrier,5645.66552734375
+own:Spirit Rend,5644.12841796875
+own:Cheat Death,5569.2275390625
+enemy:hero35,5496.06494140625
+last_bought:Counterspell,5456.30615234375
+last_bought:Escalating Resilience,5441.0625
+enemy_items:Witchmail,5440.00244140625
+ally_items:Arctic Blast,5425.6982421875
+enemy_items:Bullet Resilience,5402.64453125
+own:Scourge,5394.71728515625
+ally:hero80,5382.85595703125
+enemy_items:Phantom Strike,5349.2041015625
+ally_items:Long Range,5344.384765625
+own:Disarming Hex,5338.7666015625
+enemy_items:Crushing Fists,5335.533203125
+own:Indomitable,5326.81396484375
+ally_items:Cursed Relic,5301.685546875
+enemy_items:Escalating Resilience,5282.0185546875
+ally_items:Decay,5273.75146484375
+last_bought:Escalating Exposure,5263.9423828125
+own:Bullet Resilience,5250.09814453125
+ally:hero79,5228.5576171875
+enemy_items:Spirit Sap,5216.47998046875
+enemy_items:Infuser,5213.9521484375
+ally_items:Shadow Weave,5210.46630859375
+enemy_items:Mystic Slow,5131.54052734375
+own:Inhibitor,5125.00634765625
+ally_items:Split Shot,5121.59912109375
+enemy:hero69,5118.93359375
+ally_items:Majestic Leap,5105.46142578125
+enemy:hero52,5093.27099609375
+last_bought:Weapon Shielding,5077.55224609375
+enemy_items:Juggernaut,5076.560546875
+enemy_items:Vampiric Burst,5052.30078125
+ally_items:Divine Barrier,5041.05419921875
+own:Metal Skin,4984.7666015625
+ally:hero25,4978.54052734375
+last_bought:Mystic Slow,4968.1845703125
+last_bought:Spirit Burn,4914.9609375
+own:Ethereal Shift,4836.2255859375
+enemy:hero60,4813.71630859375
+enemy_items:Disarming Hex,4791.3759765625
+ally_items:Disarming Hex,4756.84326171875
+enemy_items:Spirit Rend,4746.76220703125
+enemy:hero8,4723.7236328125
+last_bought:Berserker,4719.05078125
+enemy_items:Alchemical Fire,4714.857421875
+enemy_items:Golden Goose Egg,4665.05029296875
+enemy_items:Return Fire,4578.0966796875
+ally_items:Witchmail,4570.50390625
+last_bought:Hollow Point,4528.25341796875
+ally_items:Refresher,4496.05078125
+ally:hero58,4445.49365234375
+last_bought:Point Blank,4437.3310546875
+ally_items:Escalating Resilience,4365.54833984375
+enemy_items:Cheat Death,4346.041015625
+own:Diviner's Kevlar,4331.58837890625
+ally_items:Juggernaut,4319.5078125
+ally_items:Return Fire,4264.6826171875
+own:Return Fire,4239.28466796875
+ally:hero69,4229.0
+ally_items:Crushing Fists,4220.9560546875
+last_bought:Intensifying Magazine,4191.380859375
+ally_items:Phantom Strike,4149.25048828125
+ally:hero35,4126.36865234375
+ally_items:Spirit Sap,4122.4052734375
+ally_items:Vampiric Burst,4112.0869140625
+last_bought:Spirit Sap,4107.46875
+own:Crippling Headshot,4064.765625
+last_bought:Spiritual Overflow,4048.541015625
+ally_items:Alchemical Fire,4040.494384765625
+enemy_items:Spellslinger,4039.363525390625
+ally:hero8,3996.904296875
+enemy_items:Rescue Beam,3944.709716796875
+ally_items:Bullet Resilience,3894.863037109375
+ally_items:Lucky Shot,3878.580322265625
+ally:hero60,3824.4765625
+enemy_items:Vortex Web,3769.64013671875
+ally_items:Golden Goose Egg,3743.932861328125
+own:Blood Tribute,3724.063232421875
+enemy_items:Crippling Headshot,3720.6904296875
+ally_items:Mystic Slow,3693.537109375
+own:Lightning Scroll,3688.91943359375
+last_bought:Weighted Shots,3668.370849609375
+enemy_items:Scourge,3666.059326171875
+ally_items:Infuser,3609.96875
+own:Colossus,3604.13916015625
+ally_items:Spirit Rend,3587.1865234375
+enemy_items:Echo Shard,3567.435791015625
+ally_items:Crippling Headshot,3506.8271484375
+ally_items:Rescue Beam,3420.3515625
+own:Silence Wave,3344.14404296875
+last_bought:Silencer,3342.31103515625
+ally_items:Vortex Web,3342.197021484375
+enemy_items:Diviner's Kevlar,3265.74462890625
+enemy_items:Glass Cannon,3245.72314453125
+ally_items:Cheat Death,3243.599365234375
+enemy_items:Ethereal Shift,3242.280517578125
+ally_items:Spellslinger,3225.51513671875
+enemy_items:Inhibitor,3187.00390625
+ally:hero52,3155.276611328125
+ally_items:Scourge,3118.1796875
+enemy_items:Healing Tempo,3111.064453125
+ally_items:Diviner's Kevlar,3073.587646484375
+enemy_items:Leech,3033.693359375
+ally_items:Healing Tempo,3008.276611328125
+last_bought:Siphon Bullets,2922.205322265625
+ally_items:Echo Shard,2890.171875
+enemy_items:Slowing Bullets,2840.514404296875
+last_bought:Veil Walker,2822.83837890625
+enemy_items:Healing Nova,2775.011474609375
+last_bought:Mystic Reverb,2727.86669921875
+ally_items:Ethereal Shift,2678.40087890625
+ally_items:Leech,2597.30810546875
+ally_items:Inhibitor,2597.260009765625
+enemy_items:Fury Trance,2501.484130859375
+ally_items:Colossus,2499.38623046875
+enemy_items:Colossus,2469.488525390625
+last_bought:Transcendent Cooldown,2305.823486328125
+enemy_items:Armor Piercer,2292.1728515625
+last_bought:Restorative Locket,2270.820068359375
+last_bought:Golden Goose Egg,2261.036865234375
+ally_items:Healing Nova,2255.815673828125
+enemy_items:Silence Wave,2244.206298828125
+ally_items:Slowing Bullets,2210.741455078125
+own:Armor Piercer,2208.0654296875
+last_bought:Plated Armor,2193.06005859375
+last_bought:Shadow Weave,2168.7021484375
+ally_items:Fury Trance,2156.751220703125
+last_bought:Lucky Shot,2148.1015625
+ally_items:Armor Piercer,2141.968017578125
+enemy_items:Blood Tribute,2133.047607421875
+enemy_items:Lightning Scroll,2123.683837890625
+last_bought:Unstoppable,2083.6328125
+ally_items:Glass Cannon,1992.785400390625
+last_bought:Healing Tempo,1937.265625
+last_bought:Decay,1862.3876953125
+enemy_items:Focus Lens,1841.5855712890625
+ally_items:Silence Wave,1819.2698974609375
+last_bought:Healing Nova,1770.378173828125
+ally_items:Lightning Scroll,1717.587158203125
+own:Magic Carpet,1675.470458984375
+ally_items:Blood Tribute,1662.4578857421875
+last_bought:Arctic Blast,1639.8529052734375
+last_bought:Heroic Aura,1619.288330078125
+last_bought:Majestic Leap,1598.5953369140625
+last_bought:Rebuttal,1561.2227783203125
+last_bought:Vampiric Burst,1480.1192626953125
+last_bought:Split Shot,1465.7637939453125
+last_bought:Witchmail,1417.1141357421875
+last_bought:Infuser,1402.8250732421875
+last_bought:Crushing Fists,1352.1033935546875
+last_bought:Cursed Relic,1347.535888671875
+enemy_items:Magic Carpet,1324.0726318359375
+enemy_items:Frenzy,1314.62451171875
+last_bought:Refresher,1296.7657470703125
+ally_items:Focus Lens,1254.3121337890625
+ally_items:Frenzy,1183.3345947265625
+last_bought:Vortex Web,1181.464599609375
+last_bought:Colossus,1178.8250732421875
+own:Frenzy,1122.9859619140625
+last_bought:Knockdown,1037.441650390625
+ally_items:Magic Carpet,1036.5386962890625
+last_bought:Spirit Rend,1032.46875
+last_bought:Spellslinger,1012.3216552734375
+last_bought:Leech,1005.3984375
+last_bought:Divine Barrier,941.5689697265625
+last_bought:Blood Tribute,939.6885375976562
+last_bought:Disarming Hex,918.7080688476562
+last_bought:Ethereal Shift,896.3642578125
+last_bought:Scourge,889.73095703125
+own:Focus Lens,844.2387084960938
+last_bought:Bullet Resilience,826.609130859375
+last_bought:Diviner's Kevlar,800.7070922851562
+last_bought:Indomitable,787.3270263671875
+last_bought:Echo Shard,784.5816040039062
+last_bought:Spellbreaker,752.621826171875
+last_bought:Glass Cannon,738.6683959960938
+last_bought:Phantom Strike,704.069091796875
+last_bought:Alchemical Fire,702.9595947265625
+last_bought:Inhibitor,699.0222778320312
+last_bought:Juggernaut,665.7252807617188
+last_bought:Crippling Headshot,640.3051147460938
+last_bought:Cheat Death,612.9801025390625
+last_bought:Metal Skin,605.9259033203125
+last_bought:Fury Trance,528.8685302734375
+last_bought:Silence Wave,480.86346435546875
+last_bought:Rescue Beam,425.7276916503906
+last_bought:Lightning Scroll,295.4541320800781
+last_bought:Return Fire,263.54144287109375
+last_bought:Armor Piercer,248.9773712158203
+last_bought:Magic Carpet,166.36729431152344
+last_bought:Frenzy,153.10076904296875
+last_bought:Focus Lens,109.00536346435547
